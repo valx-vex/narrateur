@@ -1,5 +1,7 @@
 # Narrateur
 
+<kbd>beta</kbd> &nbsp;It is young. If it breaks on your machine, open an issue and tell us what you saw.
+
 Turn a Markdown book into an audiobook, on your own Mac, in one window: choose the book, choose a narrator, press Render, then listen.
 
 Narrateur is the Mac app for [book-audio](https://github.com/valx-vex/book-audio), a free engine that reads books aloud with the open speech model Qwen3-TTS. The book is read on your Mac. There is no account to create and no cloud service, and the text of your book is never sent anywhere. The only thing fetched from the internet is the speech model itself, the first time.
